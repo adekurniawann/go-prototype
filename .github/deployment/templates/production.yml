@@ -1,0 +1,5 @@
+image_builder: golang:alpine
+published_port: 3300
+target_port: 3300
+cluster_context: default
+namespace: default

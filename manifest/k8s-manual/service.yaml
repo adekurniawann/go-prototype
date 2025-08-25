@@ -1,0 +1,13 @@
+# service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: go-prototype-service
+spec:
+  type: ClusterIP
+  selector:
+    app: go-prototype
+  ports:
+    - protocol: TCP
+      port: 3300
+      targetPort: 3300

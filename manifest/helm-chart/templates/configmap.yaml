@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: go-prototype-config
+  namespace: default
+data:
+  LOG_LEVEL: info
+  NODE_ENV: development
+  PORT: "3300"
+  SERVICE_NAME: go-prototype

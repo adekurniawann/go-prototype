@@ -1,0 +1,29 @@
+# deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: go-prototype
+  labels:
+    app: go-prototype
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: go-prototype
+  template:
+    metadata:
+      labels:
+        app: go-prototype
+    spec:
+      containers:
+      - name: go-prototype
+        image: adeekur861/go-prototype:v0.1.4-dev
+        resources:
+          limits:
+            memory: "256Mi"
+            cpu: "500m"
+          requests:
+            memory: "128Mi"
+            cpu: "250m"
+        ports:
+        - containerPort: 3300
