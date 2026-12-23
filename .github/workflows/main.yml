@@ -9,7 +9,7 @@ on:
 
 jobs:
   docker:
-    uses: adekurniwann/dry-workflows/.github/workflows/docker-build-push.yml@kubernetes
+    uses: adekurniwann/dry-workflows/.github/workflows/docker-build-push.yml@master
     secrets:
       cr_username: ${{ secrets.CR_USERNAME }}
       cr_token: ${{ secrets.CR_TOKEN }}
